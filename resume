@@ -1,0 +1,9 @@
+
+## Jogo da adivinhacao
+- adivinhacao.py - Computador pensa num numero de 1 a 10, voce tenta adivinhar com dicas Maior / Menor
+- Melhoria: contador de tentativas com tentativas = tentativas + 1
+
+## Novos aprendizados
+- random.randint(1, 10) gera numero aleatorio
+- while repete ate acertar
+- Contador para contar quantas vezes algo aconteceu
